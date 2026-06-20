@@ -1,0 +1,2792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+    META & SEO
+    ============================================ -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore the world with WanderWorld Tourism. Book your dream vacation to Paris, Dubai, Switzerland, Bali, and more. Premium travel experiences." />
+    <meta name="keywords" content="travel, tourism, wanderworld, vacation, tour packages, destinations, booking" />
+    <meta name="author" content="WanderWorld Tourism" />
+    <title>WanderWorld Tourism — Explore The World</title>
+
+    <!-- ============================================
+    FONTS & ICONS
+    ============================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- ============================================
+    STYLESHEET
+    ============================================ -->
+    <style>
+        /* ==========================================
+                   CSS VARIABLES (Light & Dark Mode)
+                   ========================================== */
+        :root {
+            /* --- Light Mode --- */
+            --bg-primary: #f8faff;
+            --bg-secondary: #ffffff;
+            --bg-glass: rgba(255, 255, 255, 0.25);
+            --bg-glass-border: rgba(255, 255, 255, 0.40);
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a4a6a;
+            --text-muted: #8888aa;
+            --accent: #6c5ce7;
+            --accent-light: #a29bfe;
+            --accent-dark: #4a3db8;
+            --gradient-main: linear-gradient(135deg, #6c5ce7 0%, #00b4d8 100%);
+            --gradient-warm: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.16);
+            --radius: 20px;
+            --radius-sm: 12px;
+            --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --glass-bg: rgba(255, 255, 255, 0.18);
+            --glass-border: rgba(255, 255, 255, 0.30);
+            --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+            --card-bg: #ffffff;
+            --nav-bg: rgba(255, 255, 255, 0.85);
+            --footer-bg: #0f0f1f;
+            --footer-text: #ccccdd;
+            --scrollbar-track: #e8e8f0;
+            --scrollbar-thumb: #6c5ce7;
+            --counter-bg: rgba(255, 255, 255, 0.10);
+        }
+
+        [data-theme="dark"] {
+            /* --- Dark Mode --- */
+            --bg-primary: #0d0d1a;
+            --bg-secondary: #1a1a2e;
+            --bg-glass: rgba(20, 20, 40, 0.60);
+            --bg-glass-border: rgba(255, 255, 255, 0.08);
+            --text-primary: #f0f0ff;
+            --text-secondary: #b0b0d0;
+            --text-muted: #707090;
+            --accent: #8b7cf7;
+            --accent-light: #b8abff;
+            --accent-dark: #5a4ac8;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.40);
+            --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.60);
+            --glass-bg: rgba(30, 30, 60, 0.35);
+            --glass-border: rgba(255, 255, 255, 0.06);
+            --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.40);
+            --card-bg: #1a1a2e;
+            --nav-bg: rgba(13, 13, 26, 0.92);
+            --footer-bg: #080812;
+            --footer-text: #8888aa;
+            --scrollbar-track: #1a1a2e;
+            --scrollbar-thumb: #6c5ce7;
+            --counter-bg: rgba(255, 255, 255, 0.06);
+        }
+
+        /* ==========================================
+                   RESET & BASE
+                   ========================================== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            transition: background-color 0.4s, color 0.4s;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--scrollbar-track);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--scrollbar-thumb);
+            border-radius: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        ul {
+            list-style: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 12px;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 48px;
+        }
+
+        /* ==========================================
+                   BUTTONS
+                   ========================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary {
+            background: var(--gradient-main);
+            color: #fff;
+            box-shadow: 0 4px 20px rgba(108, 92, 231, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 32px rgba(108, 92, 231, 0.50);
+        }
+        .btn-secondary {
+            background: var(--bg-glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            color: var(--text-primary);
+        }
+        .btn-secondary:hover {
+            background: rgba(108, 92, 231, 0.15);
+            transform: translateY(-3px);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+        }
+        .btn-outline:hover {
+            background: var(--accent);
+            color: #fff;
+            transform: translateY(-3px);
+        }
+        .btn-small {
+            padding: 10px 22px;
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+                   LOADING SCREEN
+                   ========================================== */
+        #loading-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: var(--bg-primary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s, visibility 0.8s;
+        }
+        #loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .loader-ring {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            border: 4px solid var(--bg-secondary);
+            border-top-color: var(--accent);
+            animation: spin 0.9s linear infinite;
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .loader-text {
+            margin-top: 20px;
+            font-weight: 600;
+            color: var(--accent);
+            letter-spacing: 2px;
+        }
+
+        /* ==========================================
+                   NAVIGATION
+                   ========================================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: all var(--transition);
+            background: transparent;
+        }
+        .navbar.scrolled {
+            background: var(--nav-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+            padding: 10px 0;
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo span {
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .logo i {
+            color: var(--accent);
+            -webkit-text-fill-color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+            position: relative;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-main);
+            transition: width var(--transition);
+        }
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .theme-toggle {
+            background: var(--bg-glass);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--glass-border);
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all var(--transition);
+            color: var(--text-primary);
+        }
+        .theme-toggle:hover {
+            background: var(--accent);
+            color: #fff;
+            transform: rotate(20deg);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+            background: none;
+            border: none;
+        }
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 3px;
+            background: var(--text-primary);
+            border-radius: 4px;
+            transition: all var(--transition);
+        }
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 6px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -6px);
+        }
+
+        /* ==========================================
+                   HERO
+                   ========================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: linear-gradient(135deg, rgba(13, 13, 26, 0.60) 0%, rgba(108, 92, 231, 0.30) 100%),
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80') center/cover no-repeat;
+            padding-top: 80px;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(108, 92, 231, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+        }
+        .hero-content {
+            max-width: 720px;
+        }
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #fff;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        .hero-badge i {
+            margin-right: 6px;
+        }
+        .hero h1 {
+            font-size: 4.2rem;
+            font-weight: 800;
+            line-height: 1.1;
+            color: #fff;
+            margin-bottom: 16px;
+        }
+        .hero h1 .highlight {
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 32px;
+            max-width: 520px;
+        }
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        .hero-buttons .btn-secondary {
+            color: #fff;
+            border-color: rgba(255, 255, 255, 0.30);
+        }
+        .hero-buttons .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Search Form */
+        .hero-search {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 60px;
+            padding: 8px 8px 8px 24px;
+            max-width: 700px;
+            box-shadow: var(--glass-shadow);
+        }
+        .hero-search input,
+        .hero-search select {
+            flex: 1;
+            min-width: 140px;
+            padding: 12px 0;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #fff;
+            font-size: 0.95rem;
+            font-family: inherit;
+        }
+        .hero-search input::placeholder {
+            color: rgba(255, 255, 255, 0.60);
+        }
+        .hero-search select {
+            color: #fff;
+            cursor: pointer;
+        }
+        .hero-search select option {
+            color: #1a1a2e;
+            background: #fff;
+        }
+        .hero-search .btn {
+            border-radius: 50px;
+            padding: 14px 32px;
+            flex-shrink: 0;
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            color: rgba(255, 255, 255, 0.60);
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            animation: bounceDown 2s infinite;
+            z-index: 2;
+        }
+        .scroll-indicator .mouse {
+            width: 26px;
+            height: 40px;
+            border: 2px solid rgba(255, 255, 255, 0.40);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            padding-top: 8px;
+        }
+        .scroll-indicator .mouse .wheel {
+            width: 4px;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.60);
+            border-radius: 4px;
+            animation: scrollWheel 1.8s infinite;
+        }
+        @keyframes scrollWheel {
+            0%,
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(12px);
+                opacity: 0.2;
+            }
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(8px);
+            }
+        }
+
+        /* ==========================================
+                   DESTINATIONS
+                   ========================================== */
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 28px;
+        }
+        .dest-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .dest-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-hover);
+        }
+        .dest-card-img {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        .dest-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .dest-card:hover .dest-card-img img {
+            transform: scale(1.06);
+        }
+        .dest-card-img .price-tag {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--gradient-main);
+            color: #fff;
+            padding: 4px 16px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+        .dest-card-body {
+            padding: 20px 22px 24px;
+        }
+        .dest-card-body h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .dest-card-body .country {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+        .dest-card-body .desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .dest-card-body .rating {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            color: #f7b731;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .dest-card-body .rating span {
+            color: var(--text-muted);
+            font-weight: 400;
+            margin-left: 4px;
+        }
+        .dest-card-body .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(128, 128, 128, 0.10);
+        }
+        .dest-card-body .card-footer .price {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--accent);
+        }
+
+        /* ==========================================
+                   PACKAGES
+                   ========================================== */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+        .package-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 36px 30px 40px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            position: relative;
+            overflow: hidden;
+        }
+        .package-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+        .package-card.popular {
+            border: 2px solid var(--accent);
+        }
+        .package-card.popular .popular-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--gradient-main);
+            color: #fff;
+            padding: 4px 16px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .package-card .icon {
+            font-size: 3rem;
+            margin-bottom: 12px;
+            display: inline-block;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .package-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .package-card .package-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin: 12px 0;
+        }
+        .package-card .package-price small {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-muted);
+        }
+        .package-card ul {
+            text-align: left;
+            margin: 20px 0 28px;
+            padding: 0;
+        }
+        .package-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.06);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-secondary);
+        }
+        .package-card ul li i {
+            color: var(--accent);
+            width: 20px;
+        }
+
+        /* ==========================================
+                   WHY CHOOSE US
+                   ========================================== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 28px;
+        }
+        .feature-card {
+            background: var(--card-bg);
+            padding: 32px 24px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+        .feature-card .icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            display: inline-block;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .feature-card h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* ==========================================
+                   STATISTICS
+                   ========================================== */
+        .stats-section {
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+            padding: 60px 0;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 32px;
+            text-align: center;
+        }
+        .stat-item {
+            padding: 20px;
+        }
+        .stat-item .number {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .stat-item .label {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            margin-top: 4px;
+        }
+
+        /* ==========================================
+                   GALLERY
+                   ========================================== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 16px;
+            grid-auto-flow: dense;
+        }
+        .gallery-grid .gallery-item {
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            cursor: pointer;
+            position: relative;
+            aspect-ratio: 1/1;
+        }
+        .gallery-grid .gallery-item:nth-child(1) {
+            grid-row: span 2;
+        }
+        .gallery-grid .gallery-item:nth-child(4) {
+            grid-column: span 2;
+        }
+        .gallery-grid .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .gallery-grid .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+        .gallery-grid .gallery-item .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity var(--transition);
+        }
+        .gallery-grid .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+        .gallery-grid .gallery-item .overlay i {
+            color: #fff;
+            font-size: 2.6rem;
+        }
+
+        /* ==========================================
+                   REVIEWS (Carousel)
+                   ========================================== */
+        .reviews-wrapper {
+            position: relative;
+            overflow: hidden;
+        }
+        .reviews-track {
+            display: flex;
+            transition: transform 0.6s ease;
+        }
+        .review-card {
+            flex: 0 0 100%;
+            padding: 0 20px;
+        }
+        .review-card .review-inner {
+            background: var(--card-bg);
+            padding: 36px 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .review-card .avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 12px;
+            border: 3px solid var(--accent);
+        }
+        .review-card .review-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .review-card .review-role {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+        }
+        .review-card .review-stars {
+            color: #f7b731;
+            margin-bottom: 12px;
+        }
+        .review-card .review-text {
+            color: var(--text-secondary);
+            font-style: italic;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+        .carousel-controls {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 28px;
+        }
+        .carousel-controls button {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: none;
+            background: var(--card-bg);
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all var(--transition);
+            color: var(--text-primary);
+        }
+        .carousel-controls button:hover {
+            background: var(--accent);
+            color: #fff;
+            transform: scale(1.06);
+        }
+
+        /* ==========================================
+                   BLOG
+                   ========================================== */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 28px;
+        }
+        .blog-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+        .blog-card img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .blog-card .blog-body {
+            padding: 20px 22px 24px;
+        }
+        .blog-card .blog-body .date {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 6px;
+        }
+        .blog-card .blog-body h4 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .blog-card .blog-body p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* ==========================================
+                   BOOKING FORM
+                   ========================================== */
+        .booking-form {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .booking-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .booking-form .form-group {
+            margin-bottom: 18px;
+        }
+        .booking-form .form-group.full {
+            grid-column: 1 / -1;
+        }
+        .booking-form label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+            color: var(--text-secondary);
+        }
+        .booking-form input,
+        .booking-form select,
+        .booking-form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid rgba(128, 128, 128, 0.15);
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            font-family: inherit;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            transition: border var(--transition);
+            outline: none;
+        }
+        .booking-form input:focus,
+        .booking-form select:focus,
+        .booking-form textarea:focus {
+            border-color: var(--accent);
+        }
+        .booking-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        .booking-form .error-message {
+            color: #e74c3c;
+            font-size: 0.85rem;
+            margin-top: 4px;
+            display: none;
+        }
+        .booking-form .error-message.show {
+            display: block;
+        }
+        .booking-form .form-group.error input,
+        .booking-form .form-group.error select,
+        .booking-form .form-group.error textarea {
+            border-color: #e74c3c;
+        }
+        .booking-form .form-success {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #27ae60;
+        }
+        .booking-form .form-success.show {
+            display: block;
+        }
+
+        /* ==========================================
+                   NEWSLETTER
+                   ========================================== */
+        .newsletter-section {
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+            padding: 60px 0;
+        }
+        .newsletter-box {
+            max-width: 560px;
+            margin: 0 auto;
+            text-align: center;
+            background: var(--card-bg);
+            padding: 48px 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .newsletter-box h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .newsletter-box p {
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+        }
+        .newsletter-box .news-form {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .newsletter-box .news-form input {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px 20px;
+            border: 2px solid rgba(128, 128, 128, 0.15);
+            border-radius: 50px;
+            font-size: 1rem;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            outline: none;
+            transition: border var(--transition);
+        }
+        .newsletter-box .news-form input:focus {
+            border-color: var(--accent);
+        }
+        .newsletter-box .news-form .btn {
+            flex-shrink: 0;
+        }
+        .newsletter-success {
+            display: none;
+            color: #27ae60;
+            font-weight: 600;
+            margin-top: 16px;
+        }
+        .newsletter-success.show {
+            display: block;
+        }
+
+        /* ==========================================
+                   ABOUT US
+                   ========================================== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+        .about-grid .about-image img {
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .about-grid .about-text h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .about-grid .about-text p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            line-height: 1.8;
+        }
+        .about-grid .about-text .about-stats {
+            display: flex;
+            gap: 32px;
+            margin-top: 20px;
+        }
+        .about-grid .about-text .about-stats div {
+            text-align: center;
+        }
+        .about-grid .about-text .about-stats .num {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+        .about-grid .about-text .about-stats .lbl {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        .team-card {
+            background: var(--card-bg);
+            padding: 24px 16px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all var(--transition);
+        }
+        .team-card:hover {
+            transform: translateY(-4px);
+        }
+        .team-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 12px;
+            border: 3px solid var(--accent);
+        }
+        .team-card h4 {
+            font-weight: 700;
+        }
+        .team-card p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        /* ==========================================
+                   FAQ (Accordion)
+                   ========================================== */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            overflow: hidden;
+            transition: all var(--transition);
+        }
+        .faq-item .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: background var(--transition);
+            user-select: none;
+        }
+        .faq-item .faq-question:hover {
+            background: rgba(108, 92, 231, 0.04);
+        }
+        .faq-item .faq-question i {
+            transition: transform var(--transition);
+            color: var(--accent);
+        }
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        .faq-item .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 24px;
+            color: var(--text-secondary);
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 24px 24px;
+        }
+
+        /* ==========================================
+                   CONTACT
+                   ========================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .contact-info .info-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 20px;
+            background: var(--card-bg);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .contact-info .info-item i {
+            font-size: 1.4rem;
+            color: var(--accent);
+            width: 40px;
+            text-align: center;
+        }
+        .contact-info .info-item div {
+            font-weight: 500;
+        }
+        .contact-info .info-item div small {
+            display: block;
+            font-weight: 400;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .contact-map iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: var(--radius-sm);
+            border: none;
+            filter: var(--map-filter, none);
+        }
+        [data-theme="dark"] .contact-map iframe {
+            --map-filter: invert(0.85) hue-rotate(180deg);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        .social-links a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--card-bg);
+            color: var(--text-secondary);
+            transition: all var(--transition);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            font-size: 1.1rem;
+        }
+        .social-links a:hover {
+            background: var(--accent);
+            color: #fff;
+            transform: translateY(-4px);
+        }
+
+        /* ==========================================
+                   FOOTER
+                   ========================================== */
+        .footer {
+            background: var(--footer-bg);
+            color: var(--footer-text);
+            padding: 60px 0 30px;
+            margin-top: 40px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer .brand h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+        .footer .brand h3 span {
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .footer .brand p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            max-width: 300px;
+        }
+        .footer h4 {
+            color: #fff;
+            font-weight: 600;
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+        .footer ul li {
+            padding: 6px 0;
+        }
+        .footer ul li a {
+            transition: color var(--transition);
+        }
+        .footer ul li a:hover {
+            color: var(--accent-light);
+        }
+        .footer .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+                   BACK TO TOP
+                   ========================================== */
+        #back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            border: none;
+            background: var(--gradient-main);
+            color: #fff;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(108, 92, 231, 0.40);
+            transition: all var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+        }
+        #back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        #back-to-top:hover {
+            transform: translateY(-6px) scale(1.04);
+            box-shadow: 0 8px 32px rgba(108, 92, 231, 0.60);
+        }
+
+        /* ==========================================
+                   LIGHTBOX
+                   ========================================== */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.90);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s;
+            padding: 40px;
+        }
+        .lightbox.open {
+            opacity: 1;
+            visibility: visible;
+        }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 80vh;
+            border-radius: var(--radius);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.60);
+            object-fit: contain;
+        }
+        .lightbox .close-lightbox {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 2.4rem;
+            color: #fff;
+            cursor: pointer;
+            transition: transform var(--transition);
+            background: none;
+            border: none;
+        }
+        .lightbox .close-lightbox:hover {
+            transform: rotate(90deg);
+        }
+
+        /* ==========================================
+                   SCROLL REVEAL
+                   ========================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================
+                   RESPONSIVE
+                   ========================================== */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 3.2rem;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 75%;
+                max-width: 340px;
+                height: 100vh;
+                background: var(--bg-secondary);
+                flex-direction: column;
+                padding: 80px 32px 32px;
+                gap: 16px;
+                transition: right 0.4s ease;
+                box-shadow: -8px 0 40px rgba(0, 0, 0, 0.12);
+                overflow-y: auto;
+            }
+            .nav-links.open {
+                right: 0;
+            }
+            .hamburger {
+                display: flex;
+            }
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .hero-search {
+                border-radius: 20px;
+                padding: 16px;
+                flex-direction: column;
+                background: var(--glass-bg);
+                backdrop-filter: blur(20px);
+            }
+            .hero-search input,
+            .hero-search select {
+                min-width: unset;
+                width: 100%;
+                padding: 12px 0;
+                color: var(--text-primary);
+            }
+            .hero-search select option {
+                color: #1a1a2e;
+            }
+            .hero-search .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .booking-form .form-row {
+                grid-template-columns: 1fr;
+            }
+            .gallery-grid .gallery-item:nth-child(1),
+            .gallery-grid .gallery-item:nth-child(4) {
+                grid-row: auto;
+                grid-column: auto;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .footer .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .about-grid .about-text .about-stats {
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+            .packages-grid {
+                grid-template-columns: 1fr;
+            }
+            .destinations-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .newsletter-box {
+                padding: 32px 20px;
+            }
+            .lightbox img {
+                max-width: 100%;
+                max-height: 60vh;
+            }
+            .navbar .container {
+                padding: 0 16px;
+            }
+            .contact-info .info-item {
+                padding: 12px 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero .hero-badge {
+                font-size: 0.75rem;
+                padding: 6px 14px;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .destinations-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+            .dest-card-body {
+                padding: 14px 16px 18px;
+            }
+            .dest-card-body h3 {
+                font-size: 1rem;
+            }
+            .dest-card-img {
+                height: 160px;
+            }
+            .stat-item .number {
+                font-size: 2.4rem;
+            }
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+            .team-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .booking-form {
+                padding: 24px 16px;
+            }
+            .review-card .review-inner {
+                padding: 24px 16px;
+            }
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+            .gallery-grid .gallery-item {
+                aspect-ratio: 1/1;
+            }
+            .container {
+                padding: 0 16px;
+            }
+            .section-padding {
+                padding: 50px 0;
+            }
+            .features-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+            .feature-card {
+                padding: 20px 14px;
+            }
+            .feature-card .icon {
+                font-size: 2rem;
+            }
+            .faq-item .faq-question {
+                font-size: 0.95rem;
+                padding: 16px 18px;
+            }
+            #back-to-top {
+                width: 44px;
+                height: 44px;
+                font-size: 1rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+    LOADING SCREEN
+    ========================================== -->
+    <div id="loading-screen" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <div class="loader-text">WanderWorld</div>
+    </div>
+
+    <!-- ==========================================
+    NAVIGATION
+    ========================================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container">
+            <a href="#" class="logo" aria-label="WanderWorld Tourism Home">
+                <i class="fas fa-globe-americas"></i>
+                <span>WanderWorld</span>
+            </a>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#home" role="menuitem" class="active">Home</a></li>
+                <li role="none"><a href="#destinations" role="menuitem">Destinations</a></li>
+                <li role="none"><a href="#packages" role="menuitem">Packages</a></li>
+                <li role="none"><a href="#gallery" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="#reviews" role="menuitem">Reviews</a></li>
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+    HERO
+    ========================================== -->
+    <section class="hero" id="home" aria-label="Hero Banner">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-plane"></i> Wanderlust Awaits
+                </div>
+                <h1>
+                    Explore The World With<br />
+                    <span class="highlight">WanderWorld</span>
+                </h1>
+                <p>Discover breathtaking destinations, curated tours, and unforgettable experiences — all crafted just for you.</p>
+                <div class="hero-buttons">
+                    <a href="#destinations" class="btn btn-primary">
+                        <i class="fas fa-compass"></i> Explore Tours
+                    </a>
+                    <a href="#booking" class="btn btn-secondary">
+                        <i class="fas fa-calendar-check"></i> Book Now
+                    </a>
+                </div>
+                <div class="hero-search" role="search">
+                    <input type="text" placeholder="Where do you want to go?" aria-label="Search destination" />
+                    <select aria-label="Select travel date">
+                        <option value="">Select Date</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                    <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span>SCROLL</span>
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    POPULAR DESTINATIONS
+    ========================================== -->
+    <section class="section-padding" id="destinations" aria-label="Popular Destinations">
+        <div class="container">
+            <h2 class="section-title reveal">Popular Destinations</h2>
+            <p class="section-subtitle reveal">Handpicked gems from around the globe — start your journey today.</p>
+            <div class="destinations-grid">
+                <!-- Cards will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    TOUR PACKAGES
+    ========================================== -->
+    <section class="section-padding" id="packages" style="background:var(--bg-secondary);" aria-label="Tour Packages">
+        <div class="container">
+            <h2 class="section-title reveal">Tour Packages</h2>
+            <p class="section-subtitle reveal">Choose the experience that fits your style and budget.</p>
+            <div class="packages-grid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    WHY CHOOSE US
+    ========================================== -->
+    <section class="section-padding" id="why-us" aria-label="Why Choose Us">
+        <div class="container">
+            <h2 class="section-title reveal">Why Choose Us</h2>
+            <p class="section-subtitle reveal">We make travel seamless, safe, and spectacular.</p>
+            <div class="features-grid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    STATISTICS
+    ========================================== -->
+    <section class="stats-section" aria-label="Statistics">
+        <div class="container">
+            <div class="stats-grid" id="statsGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    GALLERY
+    ========================================== -->
+    <section class="section-padding" id="gallery" aria-label="Gallery">
+        <div class="container">
+            <h2 class="section-title reveal">Travel Gallery</h2>
+            <p class="section-subtitle reveal">A glimpse into the beauty that awaits you.</p>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    CUSTOMER REVIEWS
+    ========================================== -->
+    <section class="section-padding" id="reviews" style="background:var(--bg-secondary);" aria-label="Customer Reviews">
+        <div class="container">
+            <h2 class="section-title reveal">What Travelers Say</h2>
+            <p class="section-subtitle reveal">Real stories from real adventurers.</p>
+            <div class="reviews-wrapper">
+                <div class="reviews-track" id="reviewsTrack">
+                    <!-- Injected by JS -->
+                </div>
+                <div class="carousel-controls">
+                    <button id="prevReview" aria-label="Previous review"><i class="fas fa-chevron-left"></i></button>
+                    <button id="nextReview" aria-label="Next review"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    TRAVEL BLOG
+    ========================================== -->
+    <section class="section-padding" id="blog" aria-label="Travel Blog">
+        <div class="container">
+            <h2 class="section-title reveal">Travel Blog</h2>
+            <p class="section-subtitle reveal">Stories, tips, and inspiration for your next adventure.</p>
+            <div class="blog-grid" id="blogGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    BOOKING FORM
+    ========================================== -->
+    <section class="section-padding" id="booking" style="background:var(--bg-secondary);" aria-label="Booking Form">
+        <div class="container">
+            <h2 class="section-title reveal">Book Your Trip</h2>
+            <p class="section-subtitle reveal">Fill in the details and let us take care of the rest.</p>
+            <div class="booking-form" id="bookingForm">
+                <form id="bookingFormElement" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookName">Full Name *</label>
+                            <input type="text" id="bookName" placeholder="John Doe" required />
+                            <div class="error-message" id="bookNameError">Please enter your name.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookEmail">Email Address *</label>
+                            <input type="email" id="bookEmail" placeholder="john@example.com" required />
+                            <div class="error-message" id="bookEmailError">Please enter a valid email.</div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookPhone">Phone Number</label>
+                            <input type="tel" id="bookPhone" placeholder="+1 234 567 890" />
+                        </div>
+                        <div class="form-group">
+                            <label for="bookDestination">Destination *</label>
+                            <select id="bookDestination" required>
+                                <option value="">Select a destination</option>
+                                <option value="paris">Paris</option>
+                                <option value="dubai">Dubai</option>
+                                <option value="switzerland">Switzerland</option>
+                                <option value="bali">Bali</option>
+                                <option value="maldives">Maldives</option>
+                                <option value="japan">Japan</option>
+                                <option value="singapore">Singapore</option>
+                                <option value="thailand">Thailand</option>
+                            </select>
+                            <div class="error-message" id="bookDestinationError">Please select a destination.</div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookTravelers">Number of Travelers *</label>
+                            <input type="number" id="bookTravelers" placeholder="2" min="1" required />
+                            <div class="error-message" id="bookTravelersError">Please enter a valid number.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookDate">Travel Date *</label>
+                            <input type="date" id="bookDate" required />
+                            <div class="error-message" id="bookDateError">Please select a date.</div>
+                        </div>
+                    </div>
+                    <div class="form-group full">
+                        <label for="bookMessage">Special Requests</label>
+                        <textarea id="bookMessage" placeholder="Any special requirements or preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                        <i class="fas fa-paper-plane"></i> Submit Booking
+                    </button>
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle" style="font-size:2.4rem;color:#27ae60;"></i>
+                        <p style="font-size:1.1rem;font-weight:600;margin-top:8px;">Booking submitted successfully!</p>
+                        <p style="color:var(--text-muted);">We'll contact you within 24 hours.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    NEWSLETTER
+    ========================================== -->
+    <section class="newsletter-section" aria-label="Newsletter">
+        <div class="container">
+            <div class="newsletter-box reveal">
+                <h3><i class="fas fa-envelope" style="color:var(--accent);margin-right:8px;"></i> Join Our Newsletter</h3>
+                <p>Subscribe for exclusive deals, travel tips, and destination inspiration.</p>
+                <div class="news-form">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email" aria-label="Email for newsletter" />
+                    <button class="btn btn-primary" id="newsletterBtn"><i class="fas fa-paper-plane"></i> Subscribe</button>
+                </div>
+                <div class="newsletter-success" id="newsletterSuccess">
+                    <i class="fas fa-check-circle" style="color:#27ae60;"></i> Thanks for subscribing! Check your inbox.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    ABOUT US
+    ========================================== -->
+    <section class="section-padding" id="about" aria-label="About Us">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80" alt="WanderWorld team exploring" loading="lazy" />
+                </div>
+                <div class="about-text reveal">
+                    <h3>Your Gateway to the World</h3>
+                    <p>WanderWorld Tourism was born from a simple belief: travel transforms lives. Since 2010, we've curated journeys that go beyond sightseeing — we create connections, memories, and stories.</p>
+                    <p>Our team of passionate explorers and local experts work tirelessly to craft itineraries that are authentic, sustainable, and unforgettable.</p>
+                    <div class="about-stats">
+                        <div><div class="num">15+</div><div class="lbl">Years Experience</div></div>
+                        <div><div class="num">200+</div><div class="lbl">Destinations</div></div>
+                        <div><div class="num">50k</div><div class="lbl">Happy Travelers</div></div>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top:48px;">
+                <h3 style="text-align:center;font-size:1.8rem;font-weight:700;margin-bottom:8px;">Meet Our Team</h3>
+                <p style="text-align:center;color:var(--text-secondary);margin-bottom:32px;">The faces behind your dream vacations.</p>
+                <div class="team-grid" id="teamGrid">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    FAQ
+    ========================================== -->
+    <section class="section-padding" id="faq" style="background:var(--bg-secondary);" aria-label="Frequently Asked Questions">
+        <div class="container">
+            <h2 class="section-title reveal">Frequently Asked Questions</h2>
+            <p class="section-subtitle reveal">Everything you need to know before you go.</p>
+            <div class="faq-list" id="faqList">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    CONTACT
+    ========================================== -->
+    <section class="section-padding" id="contact" aria-label="Contact Us">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <p class="section-subtitle reveal">We'd love to hear from you. Reach out anytime.</p>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>123 Wanderlust Avenue<br /><small>New York, NY 10001, USA</small></div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>+1 (800) 555-WANDER<br /><small>Mon–Fri, 9am – 8pm EST</small></div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>hello@wanderworld.travel<br /><small>We reply within 24 hours</small></div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map reveal">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215!2d-73.987!3d40.748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="WanderWorld location map"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+    FOOTER
+    ========================================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="brand">
+                    <h3><i class="fas fa-globe-americas" style="color:var(--accent);"></i> <span>WanderWorld</span></h3>
+                    <p>Explore the world with confidence. We craft journeys that inspire, connect, and transform.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#destinations">Paris</a></li>
+                        <li><a href="#destinations">Dubai</a></li>
+                        <li><a href="#destinations">Bali</a></li>
+                        <li><a href="#destinations">Maldives</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:hello@wanderworld.travel">hello@wanderworld.travel</a></li>
+                        <li><a href="tel:+18005559263">+1 (800) 555-WANDER</a></li>
+                        <li><a href="#contact">Visit Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 WanderWorld Tourism. All rights reserved.</span>
+                <span>Made with <i class="fas fa-heart" style="color:#e74c3c;"></i> for explorers</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+    BACK TO TOP
+    ========================================== -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ==========================================
+    LIGHTBOX
+    ========================================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="close-lightbox" id="closeLightbox" aria-label="Close lightbox">&times;</button>
+        <img src="" alt="Enlarged gallery image" id="lightboxImage" />
+    </div>
+
+
+    <!-- ============================================
+    JAVASCRIPT
+    ============================================ -->
+    <script>
+        /* =============================================
+               DATA
+               ============================================= */
+
+        const destinationsData = [{
+            id: 1,
+            name: 'Paris',
+            country: 'France',
+            desc: 'Romantic streets, iconic landmarks, and world-class cuisine.',
+            price: '$1,299',
+            rating: 4.9,
+            img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80'
+        }, {
+            id: 2,
+            name: 'Dubai',
+            country: 'UAE',
+            desc: 'Futuristic skyline, luxury shopping, and desert adventures.',
+            price: '$1,899',
+            rating: 4.8,
+            img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80'
+        }, {
+            id: 3,
+            name: 'Switzerland',
+            country: 'Switzerland',
+            desc: 'Alpine peaks, pristine lakes, and charming villages.',
+            price: '$2,199',
+            rating: 4.9,
+            img: 'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600&q=80'
+        }, {
+            id: 4,
+            name: 'Bali',
+            country: 'Indonesia',
+            desc: 'Tropical paradise with rice terraces and spiritual retreats.',
+            price: '$1,099',
+            rating: 4.7,
+            img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80'
+        }, {
+            id: 5,
+            name: 'Maldives',
+            country: 'Maldives',
+            desc: 'Overwater bungalows and crystal-clear turquoise waters.',
+            price: '$2,899',
+            rating: 4.9,
+            img: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80'
+        }, {
+            id: 6,
+            name: 'Japan',
+            country: 'Japan',
+            desc: 'Ancient temples meet neon cities and exquisite cuisine.',
+            price: '$2,399',
+            rating: 4.8,
+            img: 'https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600&q=80'
+        }, {
+            id: 7,
+            name: 'Singapore',
+            country: 'Singapore',
+            desc: 'Garden city with futuristic architecture and vibrant culture.',
+            price: '$1,699',
+            rating: 4.6,
+            img: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=600&q=80'
+        }, {
+            id: 8,
+            name: 'Thailand',
+            country: 'Thailand',
+            desc: 'Golden temples, bustling markets, and pristine beaches.',
+            price: '$999',
+            rating: 4.7,
+            img: 'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80'
+        }];
+
+        const packagesData = [{
+            name: 'Basic',
+            icon: 'fa-umbrella-beach',
+            price: '$599',
+            duration: '3 Days / 2 Nights',
+            hotel: '3★ Accommodation',
+            food: 'Breakfast Included',
+            transport: 'Airport Transfer',
+            guide: 'Self-Guided',
+            popular: false
+        }, {
+            name: 'Premium',
+            icon: 'fa-star',
+            price: '$1,199',
+            duration: '5 Days / 4 Nights',
+            hotel: '4★ Boutique Hotel',
+            food: 'All Meals Included',
+            transport: 'Private Car',
+            guide: 'Expert Guide',
+            popular: true
+        }, {
+            name: 'Luxury',
+            icon: 'fa-crown',
+            price: '$2,499',
+            duration: '7 Days / 6 Nights',
+            hotel: '5★ Luxury Resort',
+            food: 'Gourmet Dining',
+            transport: 'First Class',
+            guide: 'Private Concierge',
+            popular: false
+        }];
+
+        const featuresData = [
+            { icon: 'fa-tag', title: 'Best Price', desc: 'We match any price on the market.' },
+            { icon: 'fa-lock', title: 'Secure Booking', desc: 'Your data is always protected.' },
+            { icon: 'fa-users', title: 'Experienced Guides', desc: 'Local experts with deep knowledge.' },
+            { icon: 'fa-headset', title: '24/7 Support', desc: 'We\'re here for you, anytime.' }
+        ];
+
+        const statsData = [
+            { number: 50000, suffix: '+', label: 'Travelers' },
+            { number: 200, suffix: '+', label: 'Destinations' },
+            { number: 15, suffix: '+', label: 'Years Experience' },
+            { number: 4.9, suffix: '', label: 'Average Rating' }
+        ];
+
+        const galleryImages = [
+            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80',
+            'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80',
+            'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600&q=80',
+            'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80',
+            'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80',
+            'https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600&q=80',
+            'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80',
+            'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80',
+            'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80'
+        ];
+
+        const reviewsData = [{
+            name: 'Sarah Johnson',
+            role: 'Frequent Traveler',
+            avatar: 'https://randomuser.me/api/portraits/women/44.jpg',
+            rating: 5,
+            text: 'WanderWorld made our honeymoon absolutely magical. Every detail was perfect, from the hotel to the excursions. We will definitely book again!'
+        }, {
+            name: 'Michael Chen',
+            role: 'Adventure Seeker',
+            avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+            rating: 5,
+            text: 'Incredible experience! The guide was knowledgeable and the itinerary was well-balanced. I felt like I truly experienced the culture, not just the tourist spots.'
+        }, {
+            name: 'Emma Rodriguez',
+            role: 'Solo Explorer',
+            avatar: 'https://randomuser.me/api/portraits/women/68.jpg',
+            rating: 4,
+            text: 'I traveled solo and felt completely safe and supported throughout. The group was wonderful and I made friends for life. Highly recommend WanderWorld.'
+        }, {
+            name: 'James Park',
+            role: 'Family Traveler',
+            avatar: 'https://randomuser.me/api/portraits/men/75.jpg',
+            rating: 5,
+            text: 'Our family trip to Bali was flawless. The kids had a blast and we loved the cultural experiences. WanderWorld truly understands family travel.'
+        }];
+
+        const blogData = [{
+            title: '10 Hidden Gems in Paris You Must Visit',
+            date: 'May 15, 2026',
+            excerpt: 'Beyond the Eiffel Tower, discover secret courtyards and local favorites.',
+            img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80'
+        }, {
+            title: 'A Food Lover\'s Guide to Thailand',
+            date: 'May 10, 2026',
+            excerpt: 'From street food to royal cuisine, explore the flavors of Thailand.',
+            img: 'https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80'
+        }, {
+            title: 'Switzerland by Train: The Ultimate Scenic Journey',
+            date: 'May 5, 2026',
+            excerpt: 'Glacier Express, Bernina Express — and the most beautiful train rides.',
+            img: 'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=600&q=80'
+        }, {
+            title: 'Maldives on a Budget: Is It Possible?',
+            date: 'Apr 28, 2026',
+            excerpt: 'Yes! Here are our top tips for an affordable island escape.',
+            img: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80'
+        }, {
+            title: 'Japan: Ancient Traditions Meet Neon Lights',
+            date: 'Apr 20, 2026',
+            excerpt: 'How to balance temples, tea ceremonies, and Tokyo nightlife.',
+            img: 'https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600&q=80'
+        }, {
+            title: 'The Ultimate Dubai Travel Guide',
+            date: 'Apr 12, 2026',
+            excerpt: 'Everything you need to know about the City of Gold.',
+            img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80'
+        }];
+
+        const teamData = [{
+            name: 'Alice Thompson',
+            role: 'Founder & CEO',
+            img: 'https://randomuser.me/api/portraits/women/12.jpg'
+        }, {
+            name: 'David Martinez',
+            role: 'Head of Operations',
+            img: 'https://randomuser.me/api/portraits/men/22.jpg'
+        }, {
+            name: 'Priya Sharma',
+            role: 'Lead Travel Curator',
+            img: 'https://randomuser.me/api/portraits/women/56.jpg'
+        }, {
+            name: 'Liam O\'Brien',
+            role: 'Customer Experience',
+            img: 'https://randomuser.me/api/portraits/men/45.jpg'
+        }];
+
+        const faqData = [{
+            q: 'What is included in the tour packages?',
+            a: 'Our packages include accommodation, transportation, selected meals, and guided tours. Specific inclusions vary by package — check the details on each package card.'
+        }, {
+            q: 'Can I customize my itinerary?',
+            a: 'Absolutely! We offer fully customizable itineraries. Contact our travel experts and we\'ll tailor the perfect trip for you.'
+        }, {
+            q: 'What is the cancellation policy?',
+            a: 'We offer free cancellation up to 30 days before departure. Within 30 days, a partial refund may apply. Please refer to our terms for details.'
+        }, {
+            q: 'Is travel insurance included?',
+            a: 'Travel insurance is not included in the package price, but we strongly recommend it. We can help you arrange coverage at an additional cost.'
+        }, {
+            q: 'Do you offer group discounts?',
+            a: 'Yes! Groups of 6 or more receive a 10% discount. Contact us for a custom quote for larger groups.'
+        }];
+
+        /* =============================================
+           RENDER FUNCTIONS
+           ============================================= */
+
+        function renderDestinations() {
+            const grid = document.querySelector('.destinations-grid');
+            grid.innerHTML = destinationsData.map(d => `
+                    <div class="dest-card reveal">
+                        <div class="dest-card-img">
+                            <img src="${d.img}" alt="${d.name}, ${d.country}" loading="lazy" />
+                            <span class="price-tag">${d.price}</span>
+                        </div>
+                        <div class="dest-card-body">
+                            <h3>${d.name}</h3>
+                            <div class="country"><i class="fas fa-map-pin"></i> ${d.country}</div>
+                            <div class="desc">${d.desc}</div>
+                            <div class="rating">
+                                ${'★'.repeat(Math.floor(d.rating))}${d.rating % 1 >= 0.5 ? '★' : ''}
+                                <span>${d.rating}</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">${d.price}</span>
+                                <a href="#booking" class="btn btn-primary btn-small">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+        }
+
+        function renderPackages() {
+            const grid = document.querySelector('.packages-grid');
+            grid.innerHTML = packagesData.map(p => `
+                    <div class="package-card ${p.popular ? 'popular' : ''} reveal">
+                        ${p.popular ? '<span class="popular-badge">Popular</span>' : ''}
+                        <div class="icon"><i class="fas ${p.icon}"></i></div>
+                        <h3>${p.name}</h3>
+                        <div class="package-price">${p.price} <small>/ person</small></div>
+                        <ul>
+                            <li><i class="fas fa-clock"></i> ${p.duration}</li>
+                            <li><i class="fas fa-hotel"></i> ${p.hotel}</li>
+                            <li><i class="fas fa-utensils"></i> ${p.food}</li>
+                            <li><i class="fas fa-car"></i> ${p.transport}</li>
+                            <li><i class="fas fa-user-tie"></i> ${p.guide}</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary">Book Now</a>
+                    </div>
+                `).join('');
+        }
+
+        function renderFeatures() {
+            const grid = document.querySelector('.features-grid');
+            grid.innerHTML = featuresData.map(f => `
+                    <div class="feature-card reveal">
+                        <div class="icon"><i class="fas ${f.icon}"></i></div>
+                        <h4>${f.title}</h4>
+                        <p>${f.desc}</p>
+                    </div>
+                `).join('');
+        }
+
+        function renderStats() {
+            const grid = document.getElementById('statsGrid');
+            grid.innerHTML = statsData.map(s => `
+                    <div class="stat-item reveal">
+                        <div class="number" data-count="${s.number}">0</div>
+                        <div class="label">${s.label}</div>
+                    </div>
+                `).join('');
+        }
+
+        function renderGallery() {
+            const grid = document.getElementById('galleryGrid');
+            grid.innerHTML = galleryImages.map((img, i) => `
+                    <div class="gallery-item reveal" data-index="${i}">
+                        <img src="${img}" alt="Travel gallery image ${i+1}" loading="lazy" />
+                        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                `).join('');
+        }
+
+        function renderReviews() {
+            const track = document.getElementById('reviewsTrack');
+            track.innerHTML = reviewsData.map(r => `
+                    <div class="review-card">
+                        <div class="review-inner">
+                            <img class="avatar" src="${r.avatar}" alt="${r.name}" loading="lazy" />
+                            <div class="review-name">${r.name}</div>
+                            <div class="review-role">${r.role}</div>
+                            <div class="review-stars">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</div>
+                            <div class="review-text">"${r.text}"</div>
+                        </div>
+                    </div>
+                `).join('');
+        }
+
+        function renderBlog() {
+            const grid = document.getElementById('blogGrid');
+            grid.innerHTML = blogData.map(b => `
+                    <div class="blog-card reveal">
+                        <img src="${b.img}" alt="${b.title}" loading="lazy" />
+                        <div class="blog-body">
+                            <div class="date"><i class="far fa-calendar-alt"></i> ${b.date}</div>
+                            <h4>${b.title}</h4>
+                            <p>${b.excerpt}</p>
+                            <a href="#" class="btn btn-outline btn-small">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                `).join('');
+        }
+
+        function renderTeam() {
+            const grid = document.getElementById('teamGrid');
+            grid.innerHTML = teamData.map(t => `
+                    <div class="team-card reveal">
+                        <img src="${t.img}" alt="${t.name}" loading="lazy" />
+                        <h4>${t.name}</h4>
+                        <p>${t.role}</p>
+                    </div>
+                `).join('');
+        }
+
+        function renderFAQ() {
+            const list = document.getElementById('faqList');
+            list.innerHTML = faqData.map((f, i) => `
+                    <div class="faq-item reveal" data-index="${i}">
+                        <div class="faq-question">
+                            <span>${f.q}</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">${f.a}</div>
+                    </div>
+                `).join('');
+        }
+
+        /* =============================================
+           COUNTER ANIMATION
+           ============================================= */
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-item .number');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.getAttribute('data-count'), 10);
+                        const duration = 2000;
+                        const startTime = performance.now();
+
+                        function updateCount(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.floor(eased * target);
+                            el.textContent = current + (target > 1000 ? '+' : '');
+                            if (progress < 1) {
+                                requestAnimationFrame(updateCount);
+                            } else {
+                                el.textContent = target + (target > 1000 ? '+' : '');
+                            }
+                        }
+                        requestAnimationFrame(updateCount);
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.3 });
+            counters.forEach(c => observer.observe(c));
+        }
+
+        /* =============================================
+           TESTIMONIAL CAROUSEL
+           ============================================= */
+        let currentReview = 0;
+        let reviewInterval;
+
+        function goToReview(index) {
+            const track = document.getElementById('reviewsTrack');
+            const cards = track.querySelectorAll('.review-card');
+            if (!cards.length) return;
+            if (index < 0) index = cards.length - 1;
+            if (index >= cards.length) index = 0;
+            currentReview = index;
+            track.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        function nextReview() { goToReview(currentReview + 1); }
+
+        function prevReview() { goToReview(currentReview - 1); }
+
+        function startReviewAutoplay() {
+            if (reviewInterval) clearInterval(reviewInterval);
+            reviewInterval = setInterval(nextReview, 5000);
+        }
+
+        /* =============================================
+           FAQ ACCORDION
+           ============================================= */
+        function initFAQ() {
+            document.querySelectorAll('.faq-item .faq-question').forEach(q => {
+                q.addEventListener('click', function() {
+                    const item = this.parentElement;
+                    const isActive = item.classList.contains('active');
+                    // Close all
+                    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                    if (!isActive) item.classList.add('active');
+                });
+            });
+        }
+
+        /* =============================================
+           FORM VALIDATION
+           ============================================= */
+        function initBookingForm() {
+            const form = document.getElementById('bookingFormElement');
+            const success = document.getElementById('formSuccess');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                let valid = true;
+
+                // Name
+                const name = document.getElementById('bookName');
+                const nameErr = document.getElementById('bookNameError');
+                if (!name.value.trim()) {
+                    name.parentElement.classList.add('error');
+                    nameErr.classList.add('show');
+                    valid = false;
+                } else {
+                    name.parentElement.classList.remove('error');
+                    nameErr.classList.remove('show');
+                }
+
+                // Email
+                const email = document.getElementById('bookEmail');
+                const emailErr = document.getElementById('bookEmailError');
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!email.value.trim() || !emailRegex.test(email.value.trim())) {
+                    email.parentElement.classList.add('error');
+                    emailErr.classList.add('show');
+                    valid = false;
+                } else {
+                    email.parentElement.classList.remove('error');
+                    emailErr.classList.remove('show');
+                }
+
+                // Destination
+                const dest = document.getElementById('bookDestination');
+                const destErr = document.getElementById('bookDestinationError');
+                if (!dest.value) {
+                    dest.parentElement.classList.add('error');
+                    destErr.classList.add('show');
+                    valid = false;
+                } else {
+                    dest.parentElement.classList.remove('error');
+                    destErr.classList.remove('show');
+                }
+
+                // Travelers
+                const travelers = document.getElementById('bookTravelers');
+                const travelersErr = document.getElementById('bookTravelersError');
+                if (!travelers.value || parseInt(travelers.value) < 1) {
+                    travelers.parentElement.classList.add('error');
+                    travelersErr.classList.add('show');
+                    valid = false;
+                } else {
+                    travelers.parentElement.classList.remove('error');
+                    travelersErr.classList.remove('show');
+                }
+
+                // Date
+                const date = document.getElementById('bookDate');
+                const dateErr = document.getElementById('bookDateError');
+                if (!date.value) {
+                    date.parentElement.classList.add('error');
+                    dateErr.classList.add('show');
+                    valid = false;
+                } else {
+                    date.parentElement.classList.remove('error');
+                    dateErr.classList.remove('show');
+                }
+
+                if (valid) {
+                    form.style.display = 'none';
+                    success.classList.add('show');
+                    // Reset after 5s
+                    setTimeout(() => {
+                        form.reset();
+                        form.style.display = 'block';
+                        success.classList.remove('show');
+                    }, 5000);
+                }
+            });
+        }
+
+        /* =============================================
+           NEWSLETTER
+           ============================================= */
+        function initNewsletter() {
+            const btn = document.getElementById('newsletterBtn');
+            const input = document.getElementById('newsletterEmail');
+            const success = document.getElementById('newsletterSuccess');
+
+            btn.addEventListener('click', function() {
+                const email = input.value.trim();
+                const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (email && regex.test(email)) {
+                    success.classList.add('show');
+                    input.value = '';
+                    setTimeout(() => success.classList.remove('show'), 4000);
+                } else {
+                    alert('Please enter a valid email address.');
+                }
+            });
+        }
+
+        /* =============================================
+           LIGHTBOX
+           ============================================= */
+        function initLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightboxImage');
+            const close = document.getElementById('closeLightbox');
+
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    const src = this.querySelector('img').src;
+                    img.src = src;
+                    lightbox.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            function closeLightbox() {
+                lightbox.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+
+            close.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', function(e) {
+                if (e.target === this) closeLightbox();
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeLightbox();
+            });
+        }
+
+        /* =============================================
+           NAVBAR SCROLL EFFECT
+           ============================================= */
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('navLinks');
+            const links = navLinks.querySelectorAll('a');
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 80) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+                updateActiveLink();
+            });
+
+            // Hamburger
+            hamburger.addEventListener('click', function() {
+                const isOpen = navLinks.classList.toggle('open');
+                this.classList.toggle('active');
+                this.setAttribute('aria-expanded', isOpen);
+            });
+
+            // Close menu on link click
+            links.forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('open');
+                    hamburger.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            // Update active link
+            function updateActiveLink() {
+                const sections = document.querySelectorAll('section[id], .hero');
+                let current = '';
+                sections.forEach(section => {
+                    const top = section.offsetTop - 120;
+                    if (window.scrollY >= top) {
+                        current = section.getAttribute('id') || 'home';
+                    }
+                });
+                links.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            updateActiveLink();
+        }
+
+        /* =============================================
+           BACK TO TOP
+           ============================================= */
+        function initBackToTop() {
+            const btn = document.getElementById('back-to-top');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 500) {
+                    btn.classList.add('visible');
+                } else {
+                    btn.classList.remove('visible');
+                }
+            });
+            btn.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        /* =============================================
+           DARK / LIGHT MODE
+           ============================================= */
+        function initThemeToggle() {
+            const toggle = document.getElementById('themeToggle');
+            const icon = toggle.querySelector('i');
+            const current = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', current);
+            icon.className = current === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+
+            toggle.addEventListener('click', function() {
+                const theme = document.documentElement.getAttribute('data-theme');
+                const next = theme === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', next);
+                localStorage.setItem('theme', next);
+                icon.className = next === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+            });
+        }
+
+        /* =============================================
+           SCROLL REVEAL
+           ============================================= */
+        function initScrollReveal() {
+            const items = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+            items.forEach(el => observer.observe(el));
+        }
+
+        /* =============================================
+           LOADING SCREEN
+           ============================================= */
+        function initLoadingScreen() {
+            window.addEventListener('load', function() {
+                const screen = document.getElementById('loading-screen');
+                screen.classList.add('hidden');
+                setTimeout(() => { screen.style.display = 'none'; }, 800);
+            });
+            // Fallback after 3s
+            setTimeout(() => {
+                const screen = document.getElementById('loading-screen');
+                if (!screen.classList.contains('hidden')) {
+                    screen.classList.add('hidden');
+                    setTimeout(() => { screen.style.display = 'none'; }, 800);
+                }
+            }, 3000);
+        }
+
+        /* =============================================
+           SMOOTH SCROLLING (already via CSS)
+           ============================================= */
+
+        /* =============================================
+           INIT ALL
+           ============================================= */
+        document.addEventListener('DOMContentLoaded', function() {
+            renderDestinations();
+            renderPackages();
+            renderFeatures();
+            renderStats();
+            renderGallery();
+            renderReviews();
+            renderBlog();
+            renderTeam();
+            renderFAQ();
+
+            animateCounters();
+            initFAQ();
+            initBookingForm();
+            initNewsletter();
+            initLightbox();
+            initNavbar();
+            initBackToTop();
+            initThemeToggle();
+            initScrollReveal();
+            initLoadingScreen();
+
+            // Carousel controls
+            document.getElementById('prevReview').addEventListener('click', function() {
+                prevReview();
+                startReviewAutoplay();
+            });
+            document.getElementById('nextReview').addEventListener('click', function() {
+                nextReview();
+                startReviewAutoplay();
+            });
+            startReviewAutoplay();
+        });
+    </script>
+
+</body>
+</html>
